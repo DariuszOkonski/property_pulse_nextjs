@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
       className={`${poppins.variable} ${geistMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body>
+      <body suppressHydrationWarning>
         <main>{children}</main>
       </body>
     </html>
