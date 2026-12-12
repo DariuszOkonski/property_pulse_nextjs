@@ -1,5 +1,6 @@
 import { Geist_Mono, Poppins } from "next/font/google";
 import "../assets/styles/globals.css";
+import Navbar from "@/components/Navbar";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
       suppressHydrationWarning
     >
       <body suppressHydrationWarning>
+        <Navbar />
         <main>{children}</main>
       </body>
     </html>
