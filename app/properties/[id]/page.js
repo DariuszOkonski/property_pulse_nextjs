@@ -1,7 +1,13 @@
-import React from "react";
+import { Suspense } from "react";
 
-const PropertyPage = () => {
-  return <div>PropertyPage</div>;
+const PropertyPage = ({ params }) => {
+  return (
+    <Suspense fallback={<div>Loading property...</div>}>
+      {params.then(({ id }) => (
+        <div>Property ID: {id}</div>
+      ))}
+    </Suspense>
+  );
 };
 
 export default PropertyPage;
