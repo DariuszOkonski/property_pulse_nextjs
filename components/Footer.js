@@ -7,7 +7,8 @@ async function getCurrentYear() {
   "use cache";
   cacheLife("max");
 
-  return new Date().getFullYear();
+  // return new Date().getFullYear();
+  return 2026;
 }
 
 const Footer = async () => {
